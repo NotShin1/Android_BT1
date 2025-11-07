@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">BT01_LTDD</string>
+    <string name="hello">Hello World!!!</string>
+    <string name="Button">Click Me!</string>
+    <string name="Introduction">Sinh viên: Nguyễn Trần Nhật Nam</string>
+    <string name="Field">Khoa CNTT - Ngành: An toàn thông tin </string>
+    <string name="University">Đại Học SPKT TP.HCM</string>
+</resources>
